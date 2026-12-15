@@ -45,8 +45,22 @@ function isPinyinMatch(userInput, targetPinyin, hanzi) {
   return normUser === normExpected || normUserU === normExpectedU;
 }
 
+const PINYIN_MODES = [
+  {
+    id: 'hanzi-to-pinyin',
+    title: 'Chữ Hán → Gõ Pinyin',
+    desc: 'Hiện Chữ Hán (có thể bật/tắt gợi ý Tiếng Việt), gõ Pinyin.',
+  },
+  {
+    id: 'vi-to-pinyin',
+    title: 'Tiếng Việt → Gõ Pinyin',
+    desc: 'Chỉ hiện nghĩa Tiếng Việt, tự nhớ và gõ đúng Pinyin.',
+  },
+];
+
 export default function PinyinPracticeView({ deck, onBack }) {
   const words = deck.words || [];
+  const [practiceMode, setPracticeMode] = useState('hanzi-to-pinyin');
   const [questionLimit, setQuestionLimit] = useState(() =>
     words.length >= 20 ? 20 : words.length >= 10 ? 10 : 'all'
   );
@@ -182,15 +196,44 @@ export default function PinyinPracticeView({ deck, onBack }) {
             </div>
           </div>
 
-          <label className="flex items-center gap-2.5 text-sm text-slate-700 dark:text-slate-300 mb-6 cursor-pointer select-none">
-            <input
-              type="checkbox"
-              checked={showMeaningHint}
-              onChange={(e) => setShowMeaningHint(e.target.checked)}
-              className="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
-            />
-            <span>Hiển thị nghĩa Tiếng Việt gợi ý</span>
-          </label>
+          <div className="mb-6">
+            <label className="block text-xs font-medium text-slate-500 dark:text-slate-400 mb-2">
+              Chế độ luyện tập
+            </label>
+            <div className="space-y-2.5">
+              {PINYIN_MODES.map((m) => (
+                <button
+                  key={m.id}
+                  type="button"
+                  onClick={() => setPracticeMode(m.id)}
+                  className={`w-full text-left p-3.5 rounded-xl border transition-all ${
+                    practiceMode === m.id
+                      ? 'border-indigo-500 bg-indigo-50/70 dark:bg-indigo-950/50 ring-2 ring-indigo-500/20'
+                      : 'border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
+                  }`}
+                >
+                  <div className="font-semibold text-sm text-slate-900 dark:text-slate-100">
+                    {m.title}
+                  </div>
+                  <div className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                    {m.desc}
+                  </div>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {practiceMode === 'hanzi-to-pinyin' && (
+            <label className="flex items-center gap-2.5 text-sm text-slate-700 dark:text-slate-300 mb-6 cursor-pointer select-none">
+              <input
+                type="checkbox"
+                checked={showMeaningHint}
+                onChange={(e) => setShowMeaningHint(e.target.checked)}
+                className="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
+              />
+              <span>Hiển thị nghĩa Tiếng Việt gợi ý</span>
+            </label>
+          )}
 
           <button
             onClick={startPractice}
@@ -279,23 +322,25 @@ export default function PinyinPracticeView({ deck, onBack }) {
         </button>
 
         <div className="flex items-center gap-3">
-          <button
-            type="button"
-            onClick={() => setShowMeaningHint((v) => !v)}
-            className="inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
-          >
-            {showMeaningHint ? (
-              <>
-                <EyeOff className="w-3.5 h-3.5" />
-                <span>Ẩn nghĩa</span>
-              </>
-            ) : (
-              <>
-                <Eye className="w-3.5 h-3.5" />
-                <span>Hiện nghĩa</span>
-              </>
-            )}
-          </button>
+          {practiceMode === 'hanzi-to-pinyin' && (
+            <button
+              type="button"
+              onClick={() => setShowMeaningHint((v) => !v)}
+              className="inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+            >
+              {showMeaningHint ? (
+                <>
+                  <EyeOff className="w-3.5 h-3.5" />
+                  <span>Ẩn nghĩa</span>
+                </>
+              ) : (
+                <>
+                  <Eye className="w-3.5 h-3.5" />
+                  <span>Hiện nghĩa</span>
+                </>
+              )}
+            </button>
+          )}
 
           <span className="text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300">
             Còn lại:{' '}
@@ -311,27 +356,37 @@ export default function PinyinPracticeView({ deck, onBack }) {
         <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-sm">
           <div className="text-center mb-6">
             <span className="inline-block text-xs font-medium px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 mb-4">
-              Nhập Pinyin cho Chữ Hán sau
+              {practiceMode === 'vi-to-pinyin'
+                ? 'Nhập Pinyin cho nghĩa Tiếng Việt sau'
+                : 'Nhập Pinyin cho Chữ Hán sau'}
             </span>
 
-            <div className="flex items-center justify-center gap-3">
-              <span className="font-hanzi text-5xl sm:text-6xl font-medium text-slate-900 dark:text-slate-100">
-                {currentWord.hanzi}
-              </span>
-              <button
-                type="button"
-                onClick={() => speakChinese(currentWord.hanzi)}
-                title="Phát âm"
-                className="p-2 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-indigo-600 transition-colors"
-              >
-                <Volume2 className="w-5 h-5" />
-              </button>
-            </div>
-
-            {showMeaningHint && (
-              <p className="text-base text-slate-600 dark:text-slate-300 mt-3">
+            {practiceMode === 'vi-to-pinyin' ? (
+              <p className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-100">
                 {currentWord.meaning}
               </p>
+            ) : (
+              <>
+                <div className="flex items-center justify-center gap-3">
+                  <span className="font-hanzi text-5xl sm:text-6xl font-medium text-slate-900 dark:text-slate-100">
+                    {currentWord.hanzi}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => speakChinese(currentWord.hanzi)}
+                    title="Phát âm"
+                    className="p-2 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-indigo-600 transition-colors"
+                  >
+                    <Volume2 className="w-5 h-5" />
+                  </button>
+                </div>
+
+                {showMeaningHint && (
+                  <p className="text-base text-slate-600 dark:text-slate-300 mt-3">
+                    {currentWord.meaning}
+                  </p>
+                )}
+              </>
             )}
           </div>
 
@@ -392,6 +447,10 @@ export default function PinyinPracticeView({ deck, onBack }) {
                     </span>
                     <span className="text-slate-700 dark:text-slate-200 block mt-0.5">
                       Đáp án chuẩn:{' '}
+                      <strong className="font-hanzi text-base text-slate-900 dark:text-slate-100">
+                        {currentWord.hanzi}
+                      </strong>
+                      {' • '}
                       <strong className="text-indigo-600 dark:text-indigo-400">
                         {displayPinyin}
                       </strong>

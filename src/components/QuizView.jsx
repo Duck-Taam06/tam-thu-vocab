@@ -23,9 +23,14 @@ const QUIZ_MODES = [
     desc: 'Hiện Nghĩa Tiếng Việt kèm Pinyin, chọn 1 trong 4 đáp án Chữ Hán.',
   },
   {
+    id: 'pinyin-to-hanzi',
+    title: 'Pinyin → Hán tự',
+    desc: 'Chỉ hiện Pinyin, chọn 1 trong 4 đáp án Chữ Hán đúng.',
+  },
+  {
     id: 'mixed',
     title: 'Trộn ngẫu nhiên',
-    desc: 'Kết hợp xen kẽ cả 2 kiểu câu hỏi trên.',
+    desc: 'Kết hợp xen kẽ cả 3 kiểu câu hỏi trên.',
   },
 ];
 
@@ -126,12 +131,11 @@ export default function QuizView({ deck, allDecks, onBack }) {
         : Math.min(questionLimit, words.length);
     const chosenWords = shuffle(words).slice(0, count);
 
+    const mixedTypes = ['hanzi-to-vi', 'vi-to-hanzi', 'pinyin-to-hanzi'];
     const initialQueue = chosenWords.map((word) => {
       const qType =
         selectedMode === 'mixed'
-          ? Math.random() < 0.5
-            ? 'hanzi-to-vi'
-            : 'vi-to-hanzi'
+          ? mixedTypes[Math.floor(Math.random() * mixedTypes.length)]
           : selectedMode;
       return { word, qType };
     });
@@ -372,6 +376,19 @@ export default function QuizView({ deck, allDecks, onBack }) {
                   <Volume2 className="w-5 h-5" />
                 </button>
               </div>
+            ) : currentItem.qType === 'pinyin-to-hanzi' ? (
+              <div className="flex items-center justify-center gap-3">
+                <span className="text-3xl sm:text-4xl font-bold text-indigo-600 dark:text-indigo-400">
+                  {currentItem.word.pinyin || '—'}
+                </span>
+                <button
+                  onClick={() => speakChinese(currentItem.word.hanzi)}
+                  title="Nghe phát âm"
+                  className="p-2 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-indigo-600 transition-colors"
+                >
+                  <Volume2 className="w-5 h-5" />
+                </button>
+              </div>
             ) : (
               <div>
                 <p className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-100">
@@ -415,7 +432,7 @@ export default function QuizView({ deck, allDecks, onBack }) {
                 >
                   <span
                     className={
-                      currentItem.qType === 'vi-to-hanzi'
+                      currentItem.qType !== 'hanzi-to-vi'
                         ? 'font-hanzi text-2xl font-medium'
                         : 'text-sm sm:text-base font-medium'
                     }
