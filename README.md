@@ -1,4 +1,4 @@
-# NguyenDucTam — Ứng dụng Học Từ Vựng Tiếng Trung
+# Tam-Thu-vocab — Ứng dụng Học Từ Vựng Tiếng Trung
 
 Ứng dụng web học từ vựng tiếng Trung tối giản (lấy cảm hứng từ Quizlet) với các tính năng:
 - **Lật thẻ (Flashcard):** Hỗ trợ phím `Space`, `←`/`→`, phát âm chuẩn `zh-CN`, tự động phát âm khi lật, xáo trộn, đánh dấu Đã thuộc/Chưa thuộc.

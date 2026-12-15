@@ -26,7 +26,7 @@ export default function Navbar({
           <span className="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center shadow-sm">
             <BookOpen className="w-4 h-4" />
           </span>
-          <span>NguyenDucTam</span>
+          <span>Tam-Thu-vocab</span>
         </button>
 
         <div className="flex items-center gap-2">
