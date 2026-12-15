@@ -34,7 +34,6 @@ export default function AddVocabView({ decks, initialDeckId, onBack }) {
   const [dictLoaded, setDictLoaded] = useState(false);
 
   // Manual tab state
-  const [quickPaste, setQuickPaste] = useState('');
   const [pinyinQuery, setPinyinQuery] = useState('');
   const [showSuggestions, setShowSuggestions] = useState(false);
   const [imeSuggestions, setImeSuggestions] = useState([]);
@@ -204,45 +203,6 @@ export default function AddVocabView({ decks, initialDeckId, onBack }) {
     }
   };
 
-  const handleQuickPasteChange = (rawText) => {
-    setQuickPaste(rawText);
-    const text = rawText.replace(/\u00a0/g, ' ').trim();
-    if (!text) return;
-
-    // 1. Format: "你好 [nǐ hǎo] xin chào" or "你好 (nǐ hǎo) xin chào"
-    const bracketMatch = text.match(
-      /^([^\[\(]+?)\s*[\[\(]([^\]\)]+)[\]\)]\s*[-–—:]?\s*(.+)$/
-    );
-    if (bracketMatch) {
-      const h = bracketMatch[1].trim();
-      const p = bracketMatch[2].trim();
-      const m = bracketMatch[3].trim();
-      setHanzi(h);
-      setPinyinVal(p || generatePinyin(h));
-      setMeaning(m);
-      return;
-    }
-
-    // 2. Format: "你好 - xin chào" or "你好: xin chào" or "你好\txin chào"
-    const sepMatch = text.match(/^(.+?)\s*(?:\t+|[-–—]|[:：])\s*(.+)$/);
-    if (sepMatch) {
-      const left = sepMatch[1].trim();
-      const right = sepMatch[2].trim();
-      // Check if left contains hanzi + pinyin (e.g. "你好 nǐ hǎo - xin chào")
-      const hanziPinyinMatch = left.match(/^([\u4e00-\u9fff\s]+?)\s+([a-zA-Z\u00C0-\u024F\s]+)$/);
-      if (hanziPinyinMatch) {
-        const h = hanziPinyinMatch[1].trim();
-        setHanzi(h);
-        setPinyinVal(hanziPinyinMatch[2].trim());
-        setMeaning(right);
-      } else {
-        setHanzi(left);
-        setPinyinVal(generatePinyin(left));
-        setMeaning(right);
-      }
-    }
-  };
-
   const handleAddManualWord = async (e) => {
     e.preventDefault();
     if (!hanzi.trim() || !meaning.trim()) {
@@ -280,7 +240,6 @@ export default function AddVocabView({ decks, initialDeckId, onBack }) {
       setHanzi('');
       setPinyinVal('');
       setMeaning('');
-      setQuickPaste('');
     } catch (err) {
       console.error(err);
       notify('error', 'Có lỗi xảy ra khi lưu từ vựng.');
@@ -546,24 +505,10 @@ export default function AddVocabView({ decks, initialDeckId, onBack }) {
       {/* Tab 1: Manual + Pinyin Autocomplete */}
       {activeTab === 'manual' && (
         <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-sm">
-          {/* Quick Paste 1-line */}
-          <div className="mb-5">
-            <label className="block text-xs font-medium text-slate-500 dark:text-slate-400 mb-1.5">
-              Dán nhanh 1 dòng (tự động tách vào 3 ô bên dưới)
-            </label>
-            <input
-              type="text"
-              value={quickPaste}
-              onChange={(e) => handleQuickPasteChange(e.target.value)}
-              placeholder="VD: 你好 [nǐ hǎo] xin chào hoặc 你好 - xin chào"
-              className="w-full px-3.5 py-2 rounded-xl border border-dashed border-slate-300 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/40 text-sm focus:outline-none focus:border-indigo-400"
-            />
-          </div>
-
           {/* Pinyin Quick Search & Full Dictionary Lookup */}
           <div className="relative mb-6">
             <label className="block text-xs font-medium text-slate-500 dark:text-slate-400 mb-1.5">
-              Tra cứu từ điển ({dictLoaded ? `${dictEntries.length.toLocaleString()} từ HSK 1–6` : 'đang tải kho từ đầy đủ...'}) theo Pinyin, Chữ Hán hoặc Nghĩa Việt
+              Tra cứu từ điển ({dictLoaded ? `${dictEntries.length.toLocaleString()} từ HSK 1–6 & 3.0` : 'đang tải kho từ đầy đủ...'}) theo Pinyin, Chữ Hán hoặc Nghĩa Việt
             </label>
             <div className="relative">
               <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
