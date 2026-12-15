@@ -29,10 +29,16 @@ export default function AddVocabView({ decks, initialDeckId, onBack }) {
   const [newDeckName, setNewDeckName] = useState('');
   const [activeTab, setActiveTab] = useState('manual'); // manual | docx
 
+  // Dictionary state (async load public/fullDict.json, fallback to hskDict)
+  const [dictEntries, setDictEntries] = useState(hskDict);
+  const [dictLoaded, setDictLoaded] = useState(false);
+
   // Manual tab state
+  const [quickPaste, setQuickPaste] = useState('');
   const [pinyinQuery, setPinyinQuery] = useState('');
   const [showSuggestions, setShowSuggestions] = useState(false);
   const [imeSuggestions, setImeSuggestions] = useState([]);
+  const [translatingMeaning, setTranslatingMeaning] = useState(false);
   const [hanzi, setHanzi] = useState('');
   const [pinyinVal, setPinyinVal] = useState('');
   const [meaning, setMeaning] = useState('');
@@ -58,24 +64,69 @@ export default function AddVocabView({ decks, initialDeckId, onBack }) {
     setTimeout(() => setToast(null), 3500);
   };
 
-  const localSuggestions = useMemo(() => {
-    const q = pinyinQuery.toLowerCase().replace(/\s+/g, '').trim();
-    const qRaw = pinyinQuery.trim().toLowerCase();
-    if (!q) return [];
-
-    return hskDict
-      .filter(
-        (item) =>
-          item.pinyin_plain.includes(q) ||
-          item.hanzi.includes(q) ||
-          item.meaning_vi.toLowerCase().includes(qRaw)
-      )
-      .slice(0, 12);
-  }, [pinyinQuery]);
-
-  // Live Pinyin IME fallback for words not in local dictionary
   useEffect(() => {
-    const q = pinyinQuery.toLowerCase().replace(/[^a-z]/g, '');
+    let cancelled = false;
+    const dictUrl = `${import.meta.env.BASE_URL}fullDict.json`;
+    fetch(dictUrl)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!cancelled && Array.isArray(data) && data.length > 0) {
+          setDictEntries(data);
+          setDictLoaded(true);
+        }
+      })
+      .catch(() => {
+        // Fallback silently to bundled hskDict
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const localSuggestions = useMemo(() => {
+    const raw = pinyinQuery.trim().toLowerCase();
+    if (!raw) return [];
+    const qPlain = raw
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/ü/g, 'v')
+      .replace(/[^a-z0-9]/g, '');
+
+    const exact = [];
+    const prefix = [];
+    const partial = [];
+
+    for (const item of dictEntries) {
+      const pPlain = item.pinyin_plain || '';
+      const pTone = (item.pinyin || '').toLowerCase();
+      const h = item.hanzi || '';
+      const vi = (item.meaning_vi || '').toLowerCase();
+
+      if (qPlain && pPlain === qPlain) {
+        exact.push(item);
+      } else if (qPlain && pPlain.startsWith(qPlain)) {
+        prefix.push(item);
+      } else if (
+        (qPlain && pPlain.includes(qPlain)) ||
+        pTone.includes(raw) ||
+        h.includes(pinyinQuery.trim()) ||
+        vi.includes(raw)
+      ) {
+        partial.push(item);
+      }
+      if (exact.length + prefix.length >= 20) break;
+    }
+
+    return [...exact, ...prefix, ...partial].slice(0, 20);
+  }, [pinyinQuery, dictEntries]);
+
+  // Live Pinyin IME fallback for words not in fullDict.json
+  useEffect(() => {
+    const q = pinyinQuery
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-z]/g, '');
     if (!q || q.length < 2 || localSuggestions.length >= 5) {
       setImeSuggestions([]);
       return;
@@ -86,14 +137,14 @@ export default function AddVocabView({ decks, initialDeckId, onBack }) {
       try {
         const url = `https://inputtools.google.com/request?text=${encodeURIComponent(
           q
-        )}&itc=zh-t-i0-pinyin&num=6&cp=0&cs=1&ie=utf-8&oe=utf-8`;
+        )}&itc=zh-t-i0-pinyin&num=8&cp=0&cs=1&ie=utf-8&oe=utf-8`;
         const res = await fetch(url, { signal: controller.signal });
         const data = await res.json();
         if (data?.[0] === 'SUCCESS' && Array.isArray(data?.[1]?.[0]?.[1])) {
           const existingHanzi = new Set(localSuggestions.map((s) => s.hanzi));
           const candidates = data[1][0][1]
             .filter((h) => !existingHanzi.has(h))
-            .slice(0, 5)
+            .slice(0, 8)
             .map((h) => ({
               hanzi: h,
               pinyin: generatePinyin(h),
@@ -114,17 +165,82 @@ export default function AddVocabView({ decks, initialDeckId, onBack }) {
   }, [pinyinQuery, localSuggestions]);
 
   const suggestions = useMemo(
-    () => [...localSuggestions, ...imeSuggestions].slice(0, 8),
+    () => [...localSuggestions, ...imeSuggestions].slice(0, 20),
     [localSuggestions, imeSuggestions]
   );
 
-  const handlePickSuggestion = (item) => {
-    setHanzi(item.hanzi);
-    setPinyinVal(item.pinyin);
-    setMeaning(item.meaning_vi || '');
+  const handlePickSuggestion = async (item) => {
+    const selectedHanzi = item.hanzi;
+    const selectedPinyin = item.pinyin || generatePinyin(selectedHanzi);
+    setHanzi(selectedHanzi);
+    setPinyinVal(selectedPinyin);
     setPinyinQuery('');
     setImeSuggestions([]);
     setShowSuggestions(false);
+
+    if (item.meaning_vi) {
+      setMeaning(item.meaning_vi);
+      return;
+    }
+
+    // Auto-translate Chinese -> Vietnamese via MyMemory for IME candidates
+    setMeaning('');
+    setTranslatingMeaning(true);
+    try {
+      const res = await fetch(
+        `https://api.mymemory.translated.net/get?q=${encodeURIComponent(
+          selectedHanzi
+        )}&langpair=zh-CN|vi`
+      );
+      const data = await res.json();
+      const translated = data?.responseData?.translatedText?.trim();
+      if (translated && translated.toLowerCase() !== selectedHanzi.toLowerCase()) {
+        setMeaning(translated);
+      }
+    } catch {
+      // User can type meaning manually if offline
+    } finally {
+      setTranslatingMeaning(false);
+    }
+  };
+
+  const handleQuickPasteChange = (rawText) => {
+    setQuickPaste(rawText);
+    const text = rawText.replace(/\u00a0/g, ' ').trim();
+    if (!text) return;
+
+    // 1. Format: "你好 [nǐ hǎo] xin chào" or "你好 (nǐ hǎo) xin chào"
+    const bracketMatch = text.match(
+      /^([^\[\(]+?)\s*[\[\(]([^\]\)]+)[\]\)]\s*[-–—:]?\s*(.+)$/
+    );
+    if (bracketMatch) {
+      const h = bracketMatch[1].trim();
+      const p = bracketMatch[2].trim();
+      const m = bracketMatch[3].trim();
+      setHanzi(h);
+      setPinyinVal(p || generatePinyin(h));
+      setMeaning(m);
+      return;
+    }
+
+    // 2. Format: "你好 - xin chào" or "你好: xin chào" or "你好\txin chào"
+    const sepMatch = text.match(/^(.+?)\s*(?:\t+|[-–—]|[:：])\s*(.+)$/);
+    if (sepMatch) {
+      const left = sepMatch[1].trim();
+      const right = sepMatch[2].trim();
+      // Check if left contains hanzi + pinyin (e.g. "你好 nǐ hǎo - xin chào")
+      const hanziPinyinMatch = left.match(/^([\u4e00-\u9fff\s]+?)\s+([a-zA-Z\u00C0-\u024F\s]+)$/);
+      if (hanziPinyinMatch) {
+        const h = hanziPinyinMatch[1].trim();
+        setHanzi(h);
+        setPinyinVal(hanziPinyinMatch[2].trim());
+        setMeaning(right);
+      } else {
+        setHanzi(left);
+        setPinyinVal(generatePinyin(left));
+        setMeaning(right);
+      }
+    }
   };
 
   const handleAddManualWord = async (e) => {
@@ -164,6 +280,7 @@ export default function AddVocabView({ decks, initialDeckId, onBack }) {
       setHanzi('');
       setPinyinVal('');
       setMeaning('');
+      setQuickPaste('');
     } catch (err) {
       console.error(err);
       notify('error', 'Có lỗi xảy ra khi lưu từ vựng.');
@@ -429,10 +546,24 @@ export default function AddVocabView({ decks, initialDeckId, onBack }) {
       {/* Tab 1: Manual + Pinyin Autocomplete */}
       {activeTab === 'manual' && (
         <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-sm">
-          {/* Pinyin Quick Search & HSK 1-6 Lookup */}
+          {/* Quick Paste 1-line */}
+          <div className="mb-5">
+            <label className="block text-xs font-medium text-slate-500 dark:text-slate-400 mb-1.5">
+              Dán nhanh 1 dòng (tự động tách vào 3 ô bên dưới)
+            </label>
+            <input
+              type="text"
+              value={quickPaste}
+              onChange={(e) => handleQuickPasteChange(e.target.value)}
+              placeholder="VD: 你好 [nǐ hǎo] xin chào hoặc 你好 - xin chào"
+              className="w-full px-3.5 py-2 rounded-xl border border-dashed border-slate-300 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/40 text-sm focus:outline-none focus:border-indigo-400"
+            />
+          </div>
+
+          {/* Pinyin Quick Search & Full Dictionary Lookup */}
           <div className="relative mb-6">
             <label className="block text-xs font-medium text-slate-500 dark:text-slate-400 mb-1.5">
-              Tra cứu từ điển HSK 1–6 (theo Pinyin, Chữ Hán hoặc Nghĩa Việt)
+              Tra cứu từ điển ({dictLoaded ? `${dictEntries.length.toLocaleString()} từ HSK 1–6` : 'đang tải kho từ đầy đủ...'}) theo Pinyin, Chữ Hán hoặc Nghĩa Việt
             </label>
             <div className="relative">
               <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
@@ -531,7 +662,11 @@ export default function AddVocabView({ decks, initialDeckId, onBack }) {
                   type="text"
                   value={meaning}
                   onChange={(e) => setMeaning(e.target.value)}
-                  placeholder="VD: Học tập"
+                  placeholder={
+                    translatingMeaning
+                      ? 'Đang dịch nghĩa Tiếng Việt...'
+                      : 'VD: Học tập'
+                  }
                   className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
                 />
               </div>
