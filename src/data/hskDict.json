@@ -1,0 +1,2102 @@
+[
+  {
+    "hanzi": "你好",
+    "pinyin": "nǐ hǎo",
+    "pinyin_plain": "nihao",
+    "meaning_vi": "Xin chào",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "谢谢",
+    "pinyin": "xiè xie",
+    "pinyin_plain": "xiexie",
+    "meaning_vi": "Cảm ơn",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "不客气",
+    "pinyin": "bú kè qi",
+    "pinyin_plain": "bukeqi",
+    "meaning_vi": "Không có gì / Đừng khách sáo",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "再见",
+    "pinyin": "zài jiàn",
+    "pinyin_plain": "zaijian",
+    "meaning_vi": "Tạm biệt",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "对不起",
+    "pinyin": "duì bu qǐ",
+    "pinyin_plain": "duibuqi",
+    "meaning_vi": "Xin lỗi",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "没关系",
+    "pinyin": "méi guān xi",
+    "pinyin_plain": "meiguanxi",
+    "meaning_vi": "Không sao đâu",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "请",
+    "pinyin": "qǐng",
+    "pinyin_plain": "qing",
+    "meaning_vi": "Mời / Xin vui lòng",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "我",
+    "pinyin": "wǒ",
+    "pinyin_plain": "wo",
+    "meaning_vi": "Tôi / Mình",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "你",
+    "pinyin": "nǐ",
+    "pinyin_plain": "ni",
+    "meaning_vi": "Bạn / Anh / Chị",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "他",
+    "pinyin": "tā",
+    "pinyin_plain": "ta",
+    "meaning_vi": "Anh ấy / Ông ấy",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "她",
+    "pinyin": "tā",
+    "pinyin_plain": "ta",
+    "meaning_vi": "Cô ấy / Bà ấy",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "我们",
+    "pinyin": "wǒ men",
+    "pinyin_plain": "women",
+    "meaning_vi": "Chúng tôi / Chúng ta",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "好",
+    "pinyin": "hǎo",
+    "pinyin_plain": "hao",
+    "meaning_vi": "Tốt / Khỏe",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "是",
+    "pinyin": "shì",
+    "pinyin_plain": "shi",
+    "meaning_vi": "Là",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "不",
+    "pinyin": "bù",
+    "pinyin_plain": "bu",
+    "meaning_vi": "Không",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "有",
+    "pinyin": "yǒu",
+    "pinyin_plain": "you",
+    "meaning_vi": "Có",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "没有",
+    "pinyin": "méi yǒu",
+    "pinyin_plain": "meiyou",
+    "meaning_vi": "Không có",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "叫",
+    "pinyin": "jiào",
+    "pinyin_plain": "jiao",
+    "meaning_vi": "Tên là / Gọi là",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "什么",
+    "pinyin": "shén me",
+    "pinyin_plain": "shenme",
+    "meaning_vi": "Cái gì",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "名字",
+    "pinyin": "míng zi",
+    "pinyin_plain": "mingzi",
+    "meaning_vi": "Tên",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "哪儿",
+    "pinyin": "nǎr",
+    "pinyin_plain": "nar",
+    "meaning_vi": "Ở đâu",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "谁",
+    "pinyin": "shéi",
+    "pinyin_plain": "shei",
+    "meaning_vi": "Ai",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "多少",
+    "pinyin": "duō shao",
+    "pinyin_plain": "duoshao",
+    "meaning_vi": "Bao nhiêu",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "怎么",
+    "pinyin": "zěn me",
+    "pinyin_plain": "zenme",
+    "meaning_vi": "Như thế nào",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "人",
+    "pinyin": "rén",
+    "pinyin_plain": "ren",
+    "meaning_vi": "Người",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "中国",
+    "pinyin": "Zhōng guó",
+    "pinyin_plain": "zhongguo",
+    "meaning_vi": "Trung Quốc",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "越南",
+    "pinyin": "Yuè nán",
+    "pinyin_plain": "yuenan",
+    "meaning_vi": "Việt Nam",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "老师",
+    "pinyin": "lǎo shī",
+    "pinyin_plain": "laoshi",
+    "meaning_vi": "Giáo viên",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "学生",
+    "pinyin": "xué sheng",
+    "pinyin_plain": "xuesheng",
+    "meaning_vi": "Học sinh / Sinh viên",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "朋友",
+    "pinyin": "péng you",
+    "pinyin_plain": "pengyou",
+    "meaning_vi": "Bạn bè",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "爸爸",
+    "pinyin": "bà ba",
+    "pinyin_plain": "baba",
+    "meaning_vi": "Bố / Ba",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "妈妈",
+    "pinyin": "mā ma",
+    "pinyin_plain": "mama",
+    "meaning_vi": "Mẹ / Má",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "家",
+    "pinyin": "jiā",
+    "pinyin_plain": "jia",
+    "meaning_vi": "Nhà / Gia đình",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "学校",
+    "pinyin": "xué xiào",
+    "pinyin_plain": "xuexiao",
+    "meaning_vi": "Trường học",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "医院",
+    "pinyin": "yī yuàn",
+    "pinyin_plain": "yiyuan",
+    "meaning_vi": "Bệnh viện",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "工作",
+    "pinyin": "gōng zuò",
+    "pinyin_plain": "gongzuo",
+    "meaning_vi": "Công việc / Làm việc",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "学习",
+    "pinyin": "xué xí",
+    "pinyin_plain": "xuexi",
+    "meaning_vi": "Học tập",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "喜欢",
+    "pinyin": "xǐ huan",
+    "pinyin_plain": "xihuan",
+    "meaning_vi": "Thích",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "爱",
+    "pinyin": "ài",
+    "pinyin_plain": "ai",
+    "meaning_vi": "Yêu",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "想",
+    "pinyin": "xiǎng",
+    "pinyin_plain": "xiang",
+    "meaning_vi": "Muốn / Nghĩ / Nhớ",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "吃",
+    "pinyin": "chī",
+    "pinyin_plain": "chi",
+    "meaning_vi": "Ăn",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "喝",
+    "pinyin": "hē",
+    "pinyin_plain": "he",
+    "meaning_vi": "Uống",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "看",
+    "pinyin": "kàn",
+    "pinyin_plain": "kan",
+    "meaning_vi": "Xem / Nhìn / Đọc",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "听",
+    "pinyin": "tīng",
+    "pinyin_plain": "ting",
+    "meaning_vi": "Nghe",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "说",
+    "pinyin": "shuō",
+    "pinyin_plain": "shuo",
+    "meaning_vi": "Nói",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "去",
+    "pinyin": "qù",
+    "pinyin_plain": "qu",
+    "meaning_vi": "Đi",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "来",
+    "pinyin": "lái",
+    "pinyin_plain": "lai",
+    "meaning_vi": "Đến",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "买",
+    "pinyin": "mǎi",
+    "pinyin_plain": "mai",
+    "meaning_vi": "Mua",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "今天",
+    "pinyin": "jīn tiān",
+    "pinyin_plain": "jintian",
+    "meaning_vi": "Hôm nay",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "明天",
+    "pinyin": "míng tiān",
+    "pinyin_plain": "mingtian",
+    "meaning_vi": "Ngày mai",
+    "level": "HSK 1"
+  },
+  {
+    "hanzi": "欢迎",
+    "pinyin": "huān yíng",
+    "pinyin_plain": "huanying",
+    "meaning_vi": "Hoan nghênh / Chào mừng",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "帮助",
+    "pinyin": "bāng zhù",
+    "pinyin_plain": "bangzhu",
+    "meaning_vi": "Giúp đỡ",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "准备",
+    "pinyin": "zhǔn bèi",
+    "pinyin_plain": "zhunbei",
+    "meaning_vi": "Chuẩn bị",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "开始",
+    "pinyin": "kāi shǐ",
+    "pinyin_plain": "kaishi",
+    "meaning_vi": "Bắt đầu",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "介绍",
+    "pinyin": "jiè shào",
+    "pinyin_plain": "jieshao",
+    "meaning_vi": "Giới thiệu",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "问题",
+    "pinyin": "wèn tí",
+    "pinyin_plain": "wenti",
+    "meaning_vi": "Vấn đề / Câu hỏi",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "意思",
+    "pinyin": "yì si",
+    "pinyin_plain": "yisi",
+    "meaning_vi": "Ý nghĩa",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "时间",
+    "pinyin": "shí jiān",
+    "pinyin_plain": "shijian",
+    "meaning_vi": "Thời gian",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "已经",
+    "pinyin": "yǐ jīng",
+    "pinyin_plain": "yijing",
+    "meaning_vi": "Đã / Rồi",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "一起",
+    "pinyin": "yì qǐ",
+    "pinyin_plain": "yiqi",
+    "meaning_vi": "Cùng nhau",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "觉得",
+    "pinyin": "jué de",
+    "pinyin_plain": "juede",
+    "meaning_vi": "Cảm thấy",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "希望",
+    "pinyin": "xī wàng",
+    "pinyin_plain": "xiwang",
+    "meaning_vi": "Hy vọng",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "知道",
+    "pinyin": "zhī dào",
+    "pinyin_plain": "zhidao",
+    "meaning_vi": "Biết",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "懂",
+    "pinyin": "dǒng",
+    "pinyin_plain": "dong",
+    "meaning_vi": "Hiểu",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "快乐",
+    "pinyin": "kuài lè",
+    "pinyin_plain": "kuaile",
+    "meaning_vi": "Vui vẻ / Hạnh phúc",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "高兴",
+    "pinyin": "gāo xìng",
+    "pinyin_plain": "gaoxing",
+    "meaning_vi": "Vui mừng",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "漂亮",
+    "pinyin": "piào liang",
+    "pinyin_plain": "piaoliang",
+    "meaning_vi": "Xinh đẹp",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "便宜",
+    "pinyin": "pián yi",
+    "pinyin_plain": "pianyi",
+    "meaning_vi": "Rẻ",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "贵",
+    "pinyin": "guì",
+    "pinyin_plain": "gui",
+    "meaning_vi": "Đắt",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "新",
+    "pinyin": "xīn",
+    "pinyin_plain": "xin",
+    "meaning_vi": "Mới",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "快",
+    "pinyin": "kuài",
+    "pinyin_plain": "kuai",
+    "meaning_vi": "Nhanh",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "慢",
+    "pinyin": "màn",
+    "pinyin_plain": "man",
+    "meaning_vi": "Chậm",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "早",
+    "pinyin": "zǎo",
+    "pinyin_plain": "zao",
+    "meaning_vi": "Sớm",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "晚",
+    "pinyin": "wǎn",
+    "pinyin_plain": "wan",
+    "meaning_vi": "Muộn",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "忙",
+    "pinyin": "máng",
+    "pinyin_plain": "mang",
+    "meaning_vi": "Bận",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "累",
+    "pinyin": "lèi",
+    "pinyin_plain": "lei",
+    "meaning_vi": "Mệt",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "咖啡",
+    "pinyin": "kā fēi",
+    "pinyin_plain": "kafei",
+    "meaning_vi": "Cà phê",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "牛奶",
+    "pinyin": "niú nǎi",
+    "pinyin_plain": "niunai",
+    "meaning_vi": "Sữa bò",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "鸡蛋",
+    "pinyin": "jī dàn",
+    "pinyin_plain": "jidan",
+    "meaning_vi": "Trứng gà",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "面条",
+    "pinyin": "miàn tiáo",
+    "pinyin_plain": "miantiao",
+    "meaning_vi": "Mì sợi",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "西瓜",
+    "pinyin": "xī guā",
+    "pinyin_plain": "xigua",
+    "meaning_vi": "Dưa hấu",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "火车",
+    "pinyin": "huǒ chē",
+    "pinyin_plain": "huoche",
+    "meaning_vi": "Tàu hỏa",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "公共汽车",
+    "pinyin": "gōng gòng qì chē",
+    "pinyin_plain": "gonggongqiche",
+    "meaning_vi": "Xe buýt",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "机场",
+    "pinyin": "jī chǎng",
+    "pinyin_plain": "jichang",
+    "meaning_vi": "Sân bay",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "公司",
+    "pinyin": "gōng sī",
+    "pinyin_plain": "gongsi",
+    "meaning_vi": "Công ty",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "教室",
+    "pinyin": "jiào shì",
+    "pinyin_plain": "jiaoshi",
+    "meaning_vi": "Phòng học",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "房间",
+    "pinyin": "fáng jiān",
+    "pinyin_plain": "fangjian",
+    "meaning_vi": "Phòng",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "身体",
+    "pinyin": "shēn tǐ",
+    "pinyin_plain": "shenti",
+    "meaning_vi": "Cơ thể / Sức khỏe",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "生病",
+    "pinyin": "shēng bìng",
+    "pinyin_plain": "shengbing",
+    "meaning_vi": "Bị ốm / Bệnh",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "休息",
+    "pinyin": "xiū xi",
+    "pinyin_plain": "xiuxi",
+    "meaning_vi": "Nghỉ ngơi",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "运动",
+    "pinyin": "yùn dòng",
+    "pinyin_plain": "yundong",
+    "meaning_vi": "Vận động / Thể thao",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "游泳",
+    "pinyin": "yóu yǒng",
+    "pinyin_plain": "youyong",
+    "meaning_vi": "Bơi lội",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "跑步",
+    "pinyin": "pǎo bù",
+    "pinyin_plain": "paobu",
+    "meaning_vi": "Chạy bộ",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "唱歌",
+    "pinyin": "chàng gē",
+    "pinyin_plain": "changge",
+    "meaning_vi": "Hát",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "跳舞",
+    "pinyin": "tiào wǔ",
+    "pinyin_plain": "tiaowu",
+    "meaning_vi": "Nhảy múa",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "旅游",
+    "pinyin": "lǚ yóu",
+    "pinyin_plain": "lvyou",
+    "meaning_vi": "Du lịch",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "生日",
+    "pinyin": "shēng rì",
+    "pinyin_plain": "shengri",
+    "meaning_vi": "Sinh nhật",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "颜色",
+    "pinyin": "yán sè",
+    "pinyin_plain": "yanse",
+    "meaning_vi": "Màu sắc",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "哥哥",
+    "pinyin": "gē ge",
+    "pinyin_plain": "gege",
+    "meaning_vi": "Anh trai",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "姐姐",
+    "pinyin": "jiě jie",
+    "pinyin_plain": "jieji",
+    "meaning_vi": "Chị gái",
+    "level": "HSK 2"
+  },
+  {
+    "hanzi": "阿姨",
+    "pinyin": "ā yí",
+    "pinyin_plain": "ayi",
+    "meaning_vi": "Cô / Dì",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "安静",
+    "pinyin": "ān jìng",
+    "pinyin_plain": "anjing",
+    "meaning_vi": "Yên tĩnh",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "安排",
+    "pinyin": "ān pái",
+    "pinyin_plain": "anpai",
+    "meaning_vi": "Sắp xếp",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "办法",
+    "pinyin": "bàn fǎ",
+    "pinyin_plain": "banfa",
+    "meaning_vi": "Biện pháp / Cách",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "办公室",
+    "pinyin": "bàn gōng shì",
+    "pinyin_plain": "bangongshi",
+    "meaning_vi": "Văn phòng",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "帮忙",
+    "pinyin": "bāng máng",
+    "pinyin_plain": "bangmang",
+    "meaning_vi": "Giúp đỡ",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "变化",
+    "pinyin": "biàn huà",
+    "pinyin_plain": "bianhua",
+    "meaning_vi": "Thay đổi / Biến hóa",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "表示",
+    "pinyin": "biǎo shì",
+    "pinyin_plain": "biaoshi",
+    "meaning_vi": "Biểu thị / Bày tỏ",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "表演",
+    "pinyin": "biǎo yǎn",
+    "pinyin_plain": "biaoyan",
+    "meaning_vi": "Biểu diễn",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "参加",
+    "pinyin": "cān jiā",
+    "pinyin_plain": "canjia",
+    "meaning_vi": "Tham gia",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "成绩",
+    "pinyin": "chéng jì",
+    "pinyin_plain": "chengji",
+    "meaning_vi": "Thành tích / Điểm số",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "迟到",
+    "pinyin": "chí dào",
+    "pinyin_plain": "chidao",
+    "meaning_vi": "Đến muộn",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "清楚",
+    "pinyin": "qīng chu",
+    "pinyin_plain": "qingchu",
+    "meaning_vi": "Rõ ràng",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "聪明",
+    "pinyin": "cōng ming",
+    "pinyin_plain": "congming",
+    "meaning_vi": "Thông minh",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "打算",
+    "pinyin": "dǎ suàn",
+    "pinyin_plain": "dasuan",
+    "meaning_vi": "Dự định",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "担心",
+    "pinyin": "dān xīn",
+    "pinyin_plain": "danxin",
+    "meaning_vi": "Lo lắng",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "地铁",
+    "pinyin": "dì tiě",
+    "pinyin_plain": "ditie",
+    "meaning_vi": "Tàu điện ngầm",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "地图",
+    "pinyin": "dì tú",
+    "pinyin_plain": "ditu",
+    "meaning_vi": "Bản đồ",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "电梯",
+    "pinyin": "diàn tī",
+    "pinyin_plain": "dianti",
+    "meaning_vi": "Thang máy",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "电子邮件",
+    "pinyin": "diàn zǐ yóu jiàn",
+    "pinyin_plain": "dianziyoujian",
+    "meaning_vi": "Email / Thư điện tử",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "东",
+    "pinyin": "dōng",
+    "pinyin_plain": "dong",
+    "meaning_vi": "Phía Đông",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "冬",
+    "pinyin": "dōng",
+    "pinyin_plain": "dong",
+    "meaning_vi": "Mùa đông",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "锻炼",
+    "pinyin": "duàn liàn",
+    "pinyin_plain": "duanlian",
+    "meaning_vi": "Rèn luyện / Tập thể dục",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "放心",
+    "pinyin": "fàng xīn",
+    "pinyin_plain": "fangxin",
+    "meaning_vi": "Yên tâm",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "方便",
+    "pinyin": "fāng biàn",
+    "pinyin_plain": "fangbian",
+    "meaning_vi": "Thuận tiện",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "复习",
+    "pinyin": "fù xí",
+    "pinyin_plain": "fuxi",
+    "meaning_vi": "Ôn tập",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "刚才",
+    "pinyin": "gāng cái",
+    "pinyin_plain": "gangcai",
+    "meaning_vi": "Vừa nãy",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "关心",
+    "pinyin": "guān xīn",
+    "pinyin_plain": "guanxin",
+    "meaning_vi": "Quan tâm",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "关于",
+    "pinyin": "guān yú",
+    "pinyin_plain": "guanyu",
+    "meaning_vi": "Về (chủ đề)",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "环境",
+    "pinyin": "huán jìng",
+    "pinyin_plain": "huanjing",
+    "meaning_vi": "Môi trường",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "会议",
+    "pinyin": "huì yì",
+    "pinyin_plain": "huiyi",
+    "meaning_vi": "Cuộc họp / Hội nghị",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "或者",
+    "pinyin": "huò zhě",
+    "pinyin_plain": "huozhe",
+    "meaning_vi": "Hoặc là",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "几乎",
+    "pinyin": "jī hū",
+    "pinyin_plain": "jihu",
+    "meaning_vi": "Hầu như",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "机会",
+    "pinyin": "jī huì",
+    "pinyin_plain": "jihui",
+    "meaning_vi": "Cơ hội",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "记得",
+    "pinyin": "jì de",
+    "pinyin_plain": "jide",
+    "meaning_vi": "Nhớ",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "季节",
+    "pinyin": "jì jié",
+    "pinyin_plain": "jijie",
+    "meaning_vi": "Mùa",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "检查",
+    "pinyin": "jiǎn chá",
+    "pinyin_plain": "jiancha",
+    "meaning_vi": "Kiểm tra",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "简单",
+    "pinyin": "jiǎn dān",
+    "pinyin_plain": "jiandan",
+    "meaning_vi": "Đơn giản",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "健康",
+    "pinyin": "jiàn kāng",
+    "pinyin_plain": "jiankang",
+    "meaning_vi": "Khỏe mạnh / Sức khỏe",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "决定",
+    "pinyin": "jué dìng",
+    "pinyin_plain": "jueding",
+    "meaning_vi": "Quyết định",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "历史",
+    "pinyin": "lì shǐ",
+    "pinyin_plain": "lishi",
+    "meaning_vi": "Lịch sử",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "礼物",
+    "pinyin": "lǐ wù",
+    "pinyin_plain": "liwu",
+    "meaning_vi": "Quà tặng",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "明白",
+    "pinyin": "míng bai",
+    "pinyin_plain": "mingbai",
+    "meaning_vi": "Hiểu rõ",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "努力",
+    "pinyin": "nǔ lì",
+    "pinyin_plain": "nuli",
+    "meaning_vi": "Nỗ lực / Chăm chỉ",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "认真",
+    "pinyin": "rèn zhēn",
+    "pinyin_plain": "renzhen",
+    "meaning_vi": "Nghiêm túc",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "容易",
+    "pinyin": "róng yì",
+    "pinyin_plain": "rongyi",
+    "meaning_vi": "Dễ dàng",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "文化",
+    "pinyin": "wén huà",
+    "pinyin_plain": "wenhua",
+    "meaning_vi": "Văn hóa",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "习惯",
+    "pinyin": "xí guàn",
+    "pinyin_plain": "xiguan",
+    "meaning_vi": "Thói quen / Quen với",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "影响",
+    "pinyin": "yǐng xiǎng",
+    "pinyin_plain": "yingxiang",
+    "meaning_vi": "Ảnh hưởng",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "重要",
+    "pinyin": "zhòng yào",
+    "pinyin_plain": "zhongyao",
+    "meaning_vi": "Quan trọng",
+    "level": "HSK 3"
+  },
+  {
+    "hanzi": "爱情",
+    "pinyin": "ài qíng",
+    "pinyin_plain": "aiqing",
+    "meaning_vi": "Tình yêu",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "保护",
+    "pinyin": "bǎo hù",
+    "pinyin_plain": "baohu",
+    "meaning_vi": "Bảo vệ",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "保证",
+    "pinyin": "bǎo zhèng",
+    "pinyin_plain": "baozheng",
+    "meaning_vi": "Bảo đảm",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "报名",
+    "pinyin": "bào míng",
+    "pinyin_plain": "baoming",
+    "meaning_vi": "Đăng ký",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "抱歉",
+    "pinyin": "bào qiàn",
+    "pinyin_plain": "baoqian",
+    "meaning_vi": "Xin lỗi / Áy náy",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "毕业",
+    "pinyin": "bì yè",
+    "pinyin_plain": "biye",
+    "meaning_vi": "Tốt nghiệp",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "标准",
+    "pinyin": "biāo zhǔn",
+    "pinyin_plain": "biaozhun",
+    "meaning_vi": "Tiêu chuẩn",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "表达",
+    "pinyin": "biǎo dá",
+    "pinyin_plain": "biaoda",
+    "meaning_vi": "Diễn đạt / Bày tỏ",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "表扬",
+    "pinyin": "biǎo yáng",
+    "pinyin_plain": "biaoyang",
+    "meaning_vi": "Biểu dương / Khen ngợi",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "不得不",
+    "pinyin": "bù dé bù",
+    "pinyin_plain": "budebu",
+    "meaning_vi": "Không thể không",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "不管",
+    "pinyin": "bù guǎn",
+    "pinyin_plain": "buguan",
+    "meaning_vi": "Bất kể / Dù cho",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "不仅",
+    "pinyin": "bù jǐn",
+    "pinyin_plain": "bujin",
+    "meaning_vi": "Không những",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "材料",
+    "pinyin": "cái liào",
+    "pinyin_plain": "cailiao",
+    "meaning_vi": "Tài liệu / Vật liệu",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "参观",
+    "pinyin": "cān guān",
+    "pinyin_plain": "canguan",
+    "meaning_vi": "Tham quan",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "成功",
+    "pinyin": "chéng gōng",
+    "pinyin_plain": "chenggong",
+    "meaning_vi": "Thành công",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "成为",
+    "pinyin": "chéng wéi",
+    "pinyin_plain": "chengwei",
+    "meaning_vi": "Trở thành",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "诚实",
+    "pinyin": "chéng shí",
+    "pinyin_plain": "chengshi",
+    "meaning_vi": "Thành thật",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "出差",
+    "pinyin": "chū chāi",
+    "pinyin_plain": "chuchai",
+    "meaning_vi": "Đi công tác",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "出发",
+    "pinyin": "chū fā",
+    "pinyin_plain": "chufa",
+    "meaning_vi": "Xuất phát",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "答案",
+    "pinyin": "dá àn",
+    "pinyin_plain": "daan",
+    "meaning_vi": "Đáp án",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "大概",
+    "pinyin": "dà gài",
+    "pinyin_plain": "dagai",
+    "meaning_vi": "Đại khái / Khoảng",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "得意",
+    "pinyin": "dé yì",
+    "pinyin_plain": "deyi",
+    "meaning_vi": "Đắc ý / Tự hào",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "调查",
+    "pinyin": "diào chá",
+    "pinyin_plain": "diaocha",
+    "meaning_vi": "Điều tra / Khảo sát",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "发展",
+    "pinyin": "fā zhǎn",
+    "pinyin_plain": "fazhan",
+    "meaning_vi": "Phát triển",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "丰富",
+    "pinyin": "fēng fù",
+    "pinyin_plain": "fengfu",
+    "meaning_vi": "Phong phú",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "负责",
+    "pinyin": "fù zé",
+    "pinyin_plain": "fuze",
+    "meaning_vi": "Chịu trách nhiệm",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "改变",
+    "pinyin": "gǎi biàn",
+    "pinyin_plain": "gaibian",
+    "meaning_vi": "Thay đổi",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "感情",
+    "pinyin": "gǎn qíng",
+    "pinyin_plain": "ganqing",
+    "meaning_vi": "Tình cảm",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "感谢",
+    "pinyin": "gǎn xiè",
+    "pinyin_plain": "ganxie",
+    "meaning_vi": "Cảm ơn / Cảm tạ",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "鼓励",
+    "pinyin": "gǔ lì",
+    "pinyin_plain": "guli",
+    "meaning_vi": "Cổ vũ / Khích lệ",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "经验",
+    "pinyin": "jīng yàn",
+    "pinyin_plain": "jingyan",
+    "meaning_vi": "Kinh nghiệm",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "精彩",
+    "pinyin": "jīng cǎi",
+    "pinyin_plain": "jingcai",
+    "meaning_vi": "Đặc sắc / Tuyệt vời",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "经济",
+    "pinyin": "jīng jì",
+    "pinyin_plain": "jingji",
+    "meaning_vi": "Kinh tế",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "拒绝",
+    "pinyin": "jù jué",
+    "pinyin_plain": "jujue",
+    "meaning_vi": "Từ chối",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "考虑",
+    "pinyin": "kǎo lǜ",
+    "pinyin_plain": "kaolv",
+    "meaning_vi": "Cân nhắc / Suy nghĩ",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "科学",
+    "pinyin": "kē xué",
+    "pinyin_plain": "kexue",
+    "meaning_vi": "Khoa học",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "困难",
+    "pinyin": "kùn nan",
+    "pinyin_plain": "kunnan",
+    "meaning_vi": "Khó khăn",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "联系",
+    "pinyin": "lián xì",
+    "pinyin_plain": "lianxi",
+    "meaning_vi": "Liên hệ",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "流行",
+    "pinyin": "liú xíng",
+    "pinyin_plain": "liuxing",
+    "meaning_vi": "Thịnh hành / Phổ biến",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "免费",
+    "pinyin": "miǎn fèi",
+    "pinyin_plain": "mianfei",
+    "meaning_vi": "Miễn phí",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "目的",
+    "pinyin": "mù dì",
+    "pinyin_plain": "mudi",
+    "meaning_vi": "Mục đích",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "耐心",
+    "pinyin": "nài xīn",
+    "pinyin_plain": "naixin",
+    "meaning_vi": "Kiên nhẫn",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "批评",
+    "pinyin": "pī píng",
+    "pinyin_plain": "piping",
+    "meaning_vi": "Phê bình",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "社会",
+    "pinyin": "shè huì",
+    "pinyin_plain": "shehui",
+    "meaning_vi": "Xã hội",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "申请",
+    "pinyin": "shēn qǐng",
+    "pinyin_plain": "shenqing",
+    "meaning_vi": "Xin / Đăng ký",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "生活",
+    "pinyin": "shēng huó",
+    "pinyin_plain": "shenghuo",
+    "meaning_vi": "Cuộc sống",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "支持",
+    "pinyin": "zhī chí",
+    "pinyin_plain": "zhichi",
+    "meaning_vi": "Ủng hộ",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "知识",
+    "pinyin": "zhī shi",
+    "pinyin_plain": "zhishi",
+    "meaning_vi": "Kiến thức",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "重点",
+    "pinyin": "zhòng diǎn",
+    "pinyin_plain": "zhongdian",
+    "meaning_vi": "Trọng điểm",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "专业",
+    "pinyin": "zhuān yè",
+    "pinyin_plain": "zhuanye",
+    "meaning_vi": "Chuyên ngành / Chuyên nghiệp",
+    "level": "HSK 4"
+  },
+  {
+    "hanzi": "安慰",
+    "pinyin": "ān wèi",
+    "pinyin_plain": "anwei",
+    "meaning_vi": "An ủi",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "保持",
+    "pinyin": "bǎo chí",
+    "pinyin_plain": "baochi",
+    "meaning_vi": "Duy trì / Giữ vững",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "保存",
+    "pinyin": "bǎo cún",
+    "pinyin_plain": "baocun",
+    "meaning_vi": "Bảo tồn / Lưu giữ",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "背景",
+    "pinyin": "bèi jǐng",
+    "pinyin_plain": "beijing",
+    "meaning_vi": "Bối cảnh",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "本质",
+    "pinyin": "běn zhì",
+    "pinyin_plain": "benzhi",
+    "meaning_vi": "Bản chất",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "比例",
+    "pinyin": "bǐ lì",
+    "pinyin_plain": "bili",
+    "meaning_vi": "Tỷ lệ",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "避免",
+    "pinyin": "bì miǎn",
+    "pinyin_plain": "bimian",
+    "meaning_vi": "Tránh",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "编辑",
+    "pinyin": "biān jí",
+    "pinyin_plain": "bianji",
+    "meaning_vi": "Biên tập",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "辩论",
+    "pinyin": "biàn lùn",
+    "pinyin_plain": "bianlun",
+    "meaning_vi": "Biện luận / Tranh luận",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "表现",
+    "pinyin": "biǎo xiàn",
+    "pinyin_plain": "biaoxian",
+    "meaning_vi": "Biểu hiện / Thể hiện",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "把握",
+    "pinyin": "bǎ wò",
+    "pinyin_plain": "bawo",
+    "meaning_vi": "Nắm chắc",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "采取",
+    "pinyin": "cǎi qǔ",
+    "pinyin_plain": "caiqu",
+    "meaning_vi": "Áp dụng / Thực hiện",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "参考",
+    "pinyin": "cān kǎo",
+    "pinyin_plain": "cankao",
+    "meaning_vi": "Tham khảo",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "采访",
+    "pinyin": "cǎi fǎng",
+    "pinyin_plain": "caifang",
+    "meaning_vi": "Phỏng vấn",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "产品",
+    "pinyin": "chǎn pǐn",
+    "pinyin_plain": "chanpin",
+    "meaning_vi": "Sản phẩm",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "常识",
+    "pinyin": "cháng shí",
+    "pinyin_plain": "changshi",
+    "meaning_vi": "Kiến thức phổ thông",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "承认",
+    "pinyin": "chéng rèn",
+    "pinyin_plain": "chengren",
+    "meaning_vi": "Thừa nhận",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "承担",
+    "pinyin": "chéng dān",
+    "pinyin_plain": "chengdan",
+    "meaning_vi": "Đảm nhận / Gánh vác",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "充分",
+    "pinyin": "chōng fèn",
+    "pinyin_plain": "chongfen",
+    "meaning_vi": "Đầy đủ",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "创造",
+    "pinyin": "chuàng zào",
+    "pinyin_plain": "chuangzao",
+    "meaning_vi": "Sáng tạo",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "存在",
+    "pinyin": "cún zài",
+    "pinyin_plain": "cunzai",
+    "meaning_vi": "Tồn tại",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "措施",
+    "pinyin": "cuò shī",
+    "pinyin_plain": "cuoshi",
+    "meaning_vi": "Biện pháp",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "达到",
+    "pinyin": "dá dào",
+    "pinyin_plain": "dadao",
+    "meaning_vi": "Đạt tới",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "担任",
+    "pinyin": "dān rèn",
+    "pinyin_plain": "danren",
+    "meaning_vi": "Đảm nhiệm",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "独立",
+    "pinyin": "dú lì",
+    "pinyin_plain": "duli",
+    "meaning_vi": "Độc lập",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "对比",
+    "pinyin": "duì bǐ",
+    "pinyin_plain": "duibi",
+    "meaning_vi": "Đối chiếu / So sánh",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "发表",
+    "pinyin": "fā biǎo",
+    "pinyin_plain": "fabiao",
+    "meaning_vi": "Phát biểu / Công bố",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "发挥",
+    "pinyin": "fā huī",
+    "pinyin_plain": "fahui",
+    "meaning_vi": "Phát huy",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "反对",
+    "pinyin": "fǎn duì",
+    "pinyin_plain": "fandui",
+    "meaning_vi": "Phản đối",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "反映",
+    "pinyin": "fǎn yìng",
+    "pinyin_plain": "fanying",
+    "meaning_vi": "Phản ánh",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "范围",
+    "pinyin": "fàn wéi",
+    "pinyin_plain": "fanwei",
+    "meaning_vi": "Phạm vi",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "分析",
+    "pinyin": "fēn xī",
+    "pinyin_plain": "fenxi",
+    "meaning_vi": "Phân tích",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "风俗",
+    "pinyin": "fēng sú",
+    "pinyin_plain": "fengsu",
+    "meaning_vi": "Phong tục",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "改革",
+    "pinyin": "gǎi gé",
+    "pinyin_plain": "gaige",
+    "meaning_vi": "Cải cách",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "改善",
+    "pinyin": "gǎi shàn",
+    "pinyin_plain": "gaishan",
+    "meaning_vi": "Cải thiện",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "概念",
+    "pinyin": "gài niàn",
+    "pinyin_plain": "gainian",
+    "meaning_vi": "Khái niệm",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "规律",
+    "pinyin": "guī lǜ",
+    "pinyin_plain": "guilv",
+    "meaning_vi": "Quy luật",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "规模",
+    "pinyin": "guī mó",
+    "pinyin_plain": "guimo",
+    "meaning_vi": "Quy mô",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "价值",
+    "pinyin": "jià zhí",
+    "pinyin_plain": "jiazhi",
+    "meaning_vi": "Giá trị",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "坚持",
+    "pinyin": "jiān chí",
+    "pinyin_plain": "jianchi",
+    "meaning_vi": "Kiên trì",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "建议",
+    "pinyin": "jiàn yì",
+    "pinyin_plain": "jianyi",
+    "meaning_vi": "Đề nghị / Góp ý",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "结构",
+    "pinyin": "jié gòu",
+    "pinyin_plain": "jiegou",
+    "meaning_vi": "Kết cấu / Cấu trúc",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "结合",
+    "pinyin": "jié hé",
+    "pinyin_plain": "jiehe",
+    "meaning_vi": "Kết hợp",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "解决",
+    "pinyin": "jiě jué",
+    "pinyin_plain": "jiejue",
+    "meaning_vi": "Giải quyết",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "竞争",
+    "pinyin": "jìng zhēng",
+    "pinyin_plain": "jingzheng",
+    "meaning_vi": "Cạnh tranh",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "利用",
+    "pinyin": "lì yòng",
+    "pinyin_plain": "liyong",
+    "meaning_vi": "Tận dụng / Lợi dụng",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "逻辑",
+    "pinyin": "luó ji",
+    "pinyin_plain": "luoji",
+    "meaning_vi": "Logic",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "目标",
+    "pinyin": "mù biāo",
+    "pinyin_plain": "mubiao",
+    "meaning_vi": "Mục tiêu",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "趋势",
+    "pinyin": "qū shì",
+    "pinyin_plain": "qushi",
+    "meaning_vi": "Xu hướng",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "效率",
+    "pinyin": "xiào lǜ",
+    "pinyin_plain": "xiaolv",
+    "meaning_vi": "Hiệu suất",
+    "level": "HSK 5"
+  },
+  {
+    "hanzi": "爱不释手",
+    "pinyin": "ài bù shì shǒu",
+    "pinyin_plain": "aibushishou",
+    "meaning_vi": "Yêu thích không nỡ rời tay",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "安居乐业",
+    "pinyin": "ān jū lè yè",
+    "pinyin_plain": "anjuleye",
+    "meaning_vi": "An cư lạc nghiệp",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "奥秘",
+    "pinyin": "ào mì",
+    "pinyin_plain": "aomi",
+    "meaning_vi": "Bí ẩn / Huyền bí",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "巴不得",
+    "pinyin": "bā bu dé",
+    "pinyin_plain": "babude",
+    "meaning_vi": "Mong mỏi / Chỉ mong",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "摆脱",
+    "pinyin": "bǎi tuō",
+    "pinyin_plain": "baituo",
+    "meaning_vi": "Thoát khỏi",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "颁布",
+    "pinyin": "bān bù",
+    "pinyin_plain": "banbu",
+    "meaning_vi": "Ban hành / Công bố",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "饱和",
+    "pinyin": "bǎo hé",
+    "pinyin_plain": "baohe",
+    "meaning_vi": "Bão hòa",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "悲观",
+    "pinyin": "bēi guān",
+    "pinyin_plain": "beiguan",
+    "meaning_vi": "Bi quan",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "奔波",
+    "pinyin": "bēn bō",
+    "pinyin_plain": "benbo",
+    "meaning_vi": "Bôn ba / Vất vả",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "崩溃",
+    "pinyin": "bēng kuì",
+    "pinyin_plain": "bengkui",
+    "meaning_vi": "Sụp đổ",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "譬如",
+    "pinyin": "pì rú",
+    "pinyin_plain": "piru",
+    "meaning_vi": "Ví dụ như",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "偏见",
+    "pinyin": "piān jiàn",
+    "pinyin_plain": "pianjian",
+    "meaning_vi": "Thành kiến",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "平庸",
+    "pinyin": "píng yōng",
+    "pinyin_plain": "pingyong",
+    "meaning_vi": "Tầm thường",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "迫不及待",
+    "pinyin": "pò bù jí dài",
+    "pinyin_plain": "pobujidai",
+    "meaning_vi": "Nóng lòng không thể chờ",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "潜力",
+    "pinyin": "qián lì",
+    "pinyin_plain": "qianli",
+    "meaning_vi": "Tiềm lực",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "谦逊",
+    "pinyin": "qiān xùn",
+    "pinyin_plain": "qianxun",
+    "meaning_vi": "Khiêm tốn",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "巧妙",
+    "pinyin": "qiǎo miào",
+    "pinyin_plain": "qiaomiao",
+    "meaning_vi": "Khéo léo / Tinh tế",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "侵犯",
+    "pinyin": "qīn fàn",
+    "pinyin_plain": "qinfan",
+    "meaning_vi": "Xâm phạm",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "勤俭",
+    "pinyin": "qín jiǎn",
+    "pinyin_plain": "qinjian",
+    "meaning_vi": "Cần kiệm",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "清晰",
+    "pinyin": "qīng xī",
+    "pinyin_plain": "qingxi",
+    "meaning_vi": "Rõ nét",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "趋势",
+    "pinyin": "qū shì",
+    "pinyin_plain": "qushi",
+    "meaning_vi": "Xu thế",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "权力",
+    "pinyin": "quán lì",
+    "pinyin_plain": "quanli",
+    "meaning_vi": "Quyền lực",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "权益",
+    "pinyin": "quán yì",
+    "pinyin_plain": "quanyi",
+    "meaning_vi": "Quyền lợi",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "缺陷",
+    "pinyin": "quē xiàn",
+    "pinyin_plain": "quexian",
+    "meaning_vi": "Khiếm khuyết",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "确信",
+    "pinyin": "què xìn",
+    "pinyin_plain": "quexin",
+    "meaning_vi": "Tin chắc",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "然而",
+    "pinyin": "rán ér",
+    "pinyin_plain": "raner",
+    "meaning_vi": "Tuy nhiên",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "热衷",
+    "pinyin": "rè zhōng",
+    "pinyin_plain": "rezhong",
+    "meaning_vi": "Say mê / Nhiệt tình",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "仁慈",
+    "pinyin": "rén cí",
+    "pinyin_plain": "renci",
+    "meaning_vi": "Nhân từ",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "忍耐",
+    "pinyin": "rěn nài",
+    "pinyin_plain": "rennai",
+    "meaning_vi": "Nhẫn nại",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "融入",
+    "pinyin": "róng rù",
+    "pinyin_plain": "rongru",
+    "meaning_vi": "Hòa nhập",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "散文",
+    "pinyin": "sǎn wén",
+    "pinyin_plain": "sanwen",
+    "meaning_vi": "Tản văn",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "丧失",
+    "pinyin": "sàng shī",
+    "pinyin_plain": "sangshi",
+    "meaning_vi": "Đánh mất",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "筛选",
+    "pinyin": "shāi xuǎn",
+    "pinyin_plain": "shaixuan",
+    "meaning_vi": "Sàng lọc",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "擅长",
+    "pinyin": "shàn cháng",
+    "pinyin_plain": "shanchang",
+    "meaning_vi": "Sở trường / Giỏi về",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "奢侈",
+    "pinyin": "shē chǐ",
+    "pinyin_plain": "shechi",
+    "meaning_vi": "Xa xỉ",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "深奥",
+    "pinyin": "shēn ào",
+    "pinyin_plain": "shenao",
+    "meaning_vi": "Sâu sắc / Uyên thâm",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "审查",
+    "pinyin": "shěn chá",
+    "pinyin_plain": "shencha",
+    "meaning_vi": "Thẩm tra / Kiểm duyệt",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "慎重",
+    "pinyin": "shèn zhòng",
+    "pinyin_plain": "shenzhong",
+    "meaning_vi": "Thận trọng",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "生态",
+    "pinyin": "shēng tài",
+    "pinyin_plain": "shengtai",
+    "meaning_vi": "Sinh thái",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "盛行",
+    "pinyin": "shèng xíng",
+    "pinyin_plain": "shengxing",
+    "meaning_vi": "Thịnh hành",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "实施",
+    "pinyin": "shí shī",
+    "pinyin_plain": "shishi",
+    "meaning_vi": "Thi hành / Thực hiện",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "实质",
+    "pinyin": "shí zhì",
+    "pinyin_plain": "shizhi",
+    "meaning_vi": "Thực chất",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "使命",
+    "pinyin": "shǐ mìng",
+    "pinyin_plain": "shiming",
+    "meaning_vi": "Sứ mệnh",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "示范",
+    "pinyin": "shì fàn",
+    "pinyin_plain": "shifan",
+    "meaning_vi": "Làm mẫu / Thị phạm",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "释放",
+    "pinyin": "shì fàng",
+    "pinyin_plain": "shifang",
+    "meaning_vi": "Giải phóng / Phóng thích",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "舒畅",
+    "pinyin": "shū chàng",
+    "pinyin_plain": "shuchang",
+    "meaning_vi": "Khoan khoái / Thoải mái",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "衰老",
+    "pinyin": "shuāi lǎo",
+    "pinyin_plain": "shuailao",
+    "meaning_vi": "Lão hóa / Già yếu",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "思索",
+    "pinyin": "sī suǒ",
+    "pinyin_plain": "sisuo",
+    "meaning_vi": "Suy nghĩ / Suy tư",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "素养",
+    "pinyin": "sù yǎng",
+    "pinyin_plain": "suyang",
+    "meaning_vi": "Tố chất / Phẩm chất",
+    "level": "HSK 6"
+  },
+  {
+    "hanzi": "妥协",
+    "pinyin": "tuǒ xié",
+    "pinyin_plain": "tuoxie",
+    "meaning_vi": "Thỏa hiệp",
+    "level": "HSK 6"
+  }
+]
