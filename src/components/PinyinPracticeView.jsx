@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { speakChinese } from '../utils/speech';
 import { generatePinyin } from '../utils/docxParser';
+import hskDict from '../data/hskDict.json';
 
 function shuffle(arr) {
   const copy = [...arr];
@@ -68,15 +69,83 @@ export default function PinyinPracticeView({ deck, onBack }) {
   const [stage, setStage] = useState('setup'); // setup | playing | done
   const [queue, setQueue] = useState([]);
   const [inputVal, setInputVal] = useState('');
+  const [dictEntries, setDictEntries] = useState(hskDict);
+  const [liveHanzi, setLiveHanzi] = useState('');
   const [answerState, setAnswerState] = useState(null); // null | 'correct' | 'wrong'
   const [stats, setStats] = useState({ totalWords: 0, attempts: 0, wrongCount: 0 });
   const inputRef = useRef(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch(`${import.meta.env.BASE_URL}fullDict.json`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!cancelled && Array.isArray(data) && data.length > 0) {
+          setDictEntries(data);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(() => {
     if (stage === 'playing' && answerState === null) {
       inputRef.current?.focus();
     }
   }, [stage, answerState, queue]);
+
+  // Live single-result Hanzi preview for typed Pinyin (no numbered list)
+  useEffect(() => {
+    const trimmed = inputVal.trim();
+    if (!trimmed) {
+      setLiveHanzi('');
+      return;
+    }
+
+    if (/[\u4e00-\u9fff]/.test(trimmed)) {
+      setLiveHanzi(trimmed);
+      return;
+    }
+
+    const q = normalizePinyin(trimmed).replace(/v/g, 'u');
+    if (!q) {
+      setLiveHanzi('');
+      return;
+    }
+
+    const localMatch = dictEntries.find(
+      (item) => (item.pinyin_plain || '').replace(/v/g, 'u') === q
+    );
+    if (localMatch) {
+      setLiveHanzi(localMatch.hanzi);
+    }
+
+    const controller = new AbortController();
+    const timer = setTimeout(async () => {
+      try {
+        const url = `https://inputtools.google.com/request?text=${encodeURIComponent(
+          q
+        )}&itc=zh-t-i0-pinyin&num=1&cp=0&cs=1&ie=utf-8&oe=utf-8`;
+        const res = await fetch(url, { signal: controller.signal });
+        const data = await res.json();
+        const firstCandidate = data?.[1]?.[0]?.[1]?.[0];
+        if (firstCandidate) {
+          setLiveHanzi(firstCandidate);
+        } else if (!localMatch) {
+          setLiveHanzi('');
+        }
+      } catch {
+        // Keep localMatch if offline
+      }
+    }, 150);
+
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [inputVal, dictEntries]);
 
   const startPractice = () => {
     if (words.length === 0) return;
@@ -85,6 +154,7 @@ export default function PinyinPracticeView({ deck, onBack }) {
     const initialQueue = shuffle(words).slice(0, count);
     setQueue(initialQueue);
     setInputVal('');
+    setLiveHanzi('');
     setAnswerState(null);
     setStats({ totalWords: count, attempts: 0, wrongCount: 0 });
     setStage('playing');
@@ -106,7 +176,9 @@ export default function PinyinPracticeView({ deck, onBack }) {
 
     if (!inputVal.trim()) return;
 
-    const isCorrect = isPinyinMatch(inputVal, currentWord.pinyin, currentWord.hanzi);
+    const isCorrect =
+      isPinyinMatch(inputVal, currentWord.pinyin, currentWord.hanzi) ||
+      inputVal.trim() === currentWord.hanzi;
     setAnswerState(isCorrect ? 'correct' : 'wrong');
     setStats((s) => ({
       ...s,
@@ -137,8 +209,22 @@ export default function PinyinPracticeView({ deck, onBack }) {
 
     setQueue(nextQueue);
     setInputVal('');
+    setLiveHanzi('');
     setAnswerState(null);
   };
+
+  // Ensure pressing Enter anywhere advances to next question after grading
+  useEffect(() => {
+    if (stage !== 'playing' || answerState === null) return;
+    const onKeyDown = (e) => {
+      if (e.key === 'Enter' && e.target.tagName !== 'INPUT' && e.target.tagName !== 'BUTTON') {
+        e.preventDefault();
+        advanceQueue(answerState === 'wrong');
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  });
 
   if (stage === 'setup') {
     const countOptions = [
@@ -397,7 +483,7 @@ export default function PinyinPracticeView({ deck, onBack }) {
               value={inputVal}
               readOnly={answerState !== null}
               onChange={(e) => setInputVal(e.target.value)}
-              placeholder="Gõ Pinyin (VD: nihao)..."
+              placeholder="Gõ Pinyin (VD: zhoumo)..."
               autoComplete="off"
               autoCorrect="off"
               autoCapitalize="off"
@@ -410,6 +496,14 @@ export default function PinyinPracticeView({ deck, onBack }) {
                   : 'border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/70 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20'
               }`}
             />
+
+            {liveHanzi && (
+              <div className="py-2 text-center">
+                <span className="font-hanzi text-3xl sm:text-4xl font-medium text-slate-800 dark:text-slate-100">
+                  {liveHanzi}
+                </span>
+              </div>
+            )}
 
             {answerState === null ? (
               <button
