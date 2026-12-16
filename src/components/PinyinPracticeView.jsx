@@ -71,6 +71,7 @@ export default function PinyinPracticeView({ deck, onBack }) {
   const [inputVal, setInputVal] = useState('');
   const [dictEntries, setDictEntries] = useState(hskDict);
   const [liveHanzi, setLiveHanzi] = useState('');
+  const [submittedHanzi, setSubmittedHanzi] = useState('');
   const [answerState, setAnswerState] = useState(null); // null | 'correct' | 'wrong'
   const [stats, setStats] = useState({ totalWords: 0, attempts: 0, wrongCount: 0 });
   const inputRef = useRef(null);
@@ -139,7 +140,7 @@ export default function PinyinPracticeView({ deck, onBack }) {
       } catch {
         // Keep localMatch if offline
       }
-    }, 150);
+    }, 200);
 
     return () => {
       clearTimeout(timer);
@@ -155,6 +156,7 @@ export default function PinyinPracticeView({ deck, onBack }) {
     setQueue(initialQueue);
     setInputVal('');
     setLiveHanzi('');
+    setSubmittedHanzi('');
     setAnswerState(null);
     setStats({ totalWords: count, attempts: 0, wrongCount: 0 });
     setStage('playing');
@@ -176,9 +178,12 @@ export default function PinyinPracticeView({ deck, onBack }) {
 
     if (!inputVal.trim()) return;
 
+    const previewHanzi = liveHanzi.trim();
     const isCorrect =
+      previewHanzi === currentWord.hanzi ||
       isPinyinMatch(inputVal, currentWord.pinyin, currentWord.hanzi) ||
       inputVal.trim() === currentWord.hanzi;
+    setSubmittedHanzi(previewHanzi);
     setAnswerState(isCorrect ? 'correct' : 'wrong');
     setStats((s) => ({
       ...s,
@@ -210,6 +215,7 @@ export default function PinyinPracticeView({ deck, onBack }) {
     setQueue(nextQueue);
     setInputVal('');
     setLiveHanzi('');
+    setSubmittedHanzi('');
     setAnswerState(null);
   };
 
@@ -498,8 +504,11 @@ export default function PinyinPracticeView({ deck, onBack }) {
             />
 
             {liveHanzi && (
-              <div className="py-2 text-center">
-                <span className="font-hanzi text-3xl sm:text-4xl font-medium text-slate-800 dark:text-slate-100">
+              <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 py-3 px-4 text-center">
+                <span className="block text-[11px] uppercase tracking-wider text-slate-400 mb-1">
+                  Xem trước Chữ Hán
+                </span>
+                <span className="font-hanzi text-3xl sm:text-4xl font-medium text-slate-900 dark:text-slate-100">
                   {liveHanzi}
                 </span>
               </div>
@@ -540,6 +549,15 @@ export default function PinyinPracticeView({ deck, onBack }) {
                         : 'Chưa đúng — từ này sẽ được lặp lại sau'}
                     </span>
                     <span className="text-slate-700 dark:text-slate-200 block mt-0.5">
+                      {answerState === 'wrong' && (
+                        <span className="block text-rose-700 dark:text-rose-300 mb-0.5">
+                          Bạn vừa gõ:{' '}
+                          <strong className="font-hanzi text-base">
+                            {submittedHanzi || inputVal}
+                          </strong>
+                          {submittedHanzi && ` (${inputVal.trim()})`}
+                        </span>
+                      )}
                       Đáp án chuẩn:{' '}
                       <strong className="font-hanzi text-base text-slate-900 dark:text-slate-100">
                         {currentWord.hanzi}
